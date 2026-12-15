@@ -1,0 +1,79 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Local editor settings and scratch files
+.vscode/
+.cursor/
+.codex/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.tooling/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Local & generated
+/releases/
+/.phone_backup/
+android/local.properties
+android/key.properties
+android/.cxx/
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ipa
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+.env
+.env.*
+!.env.example
+
+# Do not commit user data, including journal files and exported backups.
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+memo_backup_*.json
+/tool/export_phone_backup.dart
+/tool/list_db_titles.dart
+/tool/open_memo_database.dart
+/tool/search_db_text.dart

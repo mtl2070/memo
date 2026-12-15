@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LaunchTheme" parent="MemoSystemLaunchTheme" />
+
+    <style name="MemoSystemLaunchTheme" parent="NormalTheme">
+        <item name="android:windowSplashScreenBackground">@color/memo_launch_surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_logo_android12</item>
+    </style>
+</resources>
